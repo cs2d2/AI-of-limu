@@ -1,24 +1,24 @@
 {
   "main": {
-    "id": "8b68295f19cabeae",
+    "id": "225ee0990ae9fb3a",
     "type": "split",
     "children": [
       {
-        "id": "9672ea513f8ff07f",
+        "id": "5b93fb248046bb01",
         "type": "tabs",
         "children": [
           {
-            "id": "3d4f39cfbca5ad70",
+            "id": "9699a65fa34a2859",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "分布式计算.md",
+                "file": "LSTM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "分布式计算"
+              "title": "LSTM"
             }
           }
         ]
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "69c176fd38bacf16",
+    "id": "6c86172f7223510e",
     "type": "split",
     "children": [
       {
-        "id": "cfc90b6ecfd7cc4b",
+        "id": "7a52c0c1a9079d66",
         "type": "tabs",
         "children": [
           {
-            "id": "c75d55f15bb4839f",
+            "id": "72d1f320c86e2f1f",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +50,7 @@
             }
           },
           {
-            "id": "378e1262602d0039",
+            "id": "5fe1bdf1959dbdda",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,11 +67,14 @@
             }
           },
           {
-            "id": "002b55196bbe685d",
+            "id": "f7d2dde516d0be73",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
@@ -83,20 +86,20 @@
     "width": 300
   },
   "right": {
-    "id": "dabaab9635bd57ee",
+    "id": "b137018149db398c",
     "type": "split",
     "children": [
       {
-        "id": "23f509df1c2412f5",
+        "id": "4b6296243d0e4817",
         "type": "tabs",
         "children": [
           {
-            "id": "87354d1134d8d9f5",
+            "id": "087401e15a051cf6",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "未命名.md",
+                "file": "AI-of-limu/GRU门控.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,25 +109,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "未命名 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
-            "id": "32e5d413d1ba22b5",
+            "id": "a5dae9809108264e",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "未命名.md",
+                "file": "AI-of-limu/RNN.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "未命名 的出链列表"
+              "title": "出链"
             }
           },
           {
-            "id": "ddd6908d4b4dd84b",
+            "id": "5f9b1984d4b420b6",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -139,7 +142,7 @@
             }
           },
           {
-            "id": "1296fe1bc5307f10",
+            "id": "261d5eb84e3a6fbb",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -153,18 +156,18 @@
             }
           },
           {
-            "id": "6874f432506ce7fd",
+            "id": "d526e13febd38f8a",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "未命名.md",
+                "file": "AI-of-limu/RNN.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "未命名 的大纲"
+              "title": "大纲"
             }
           }
         ]
@@ -185,52 +188,30 @@
       "bases:新建数据库": false
     }
   },
-  "active": "3d4f39cfbca5ad70",
+  "active": "9699a65fa34a2859",
   "lastOpenFiles": [
-    "assets/分布式计算/file-20260919215549042.png",
-    "assets/分布式计算",
-    "ResNet.md",
-    "分布式计算.md",
-    "assets/ResNet/file-20260828165712432.png",
-    "assets/ResNet/file-20260828101415899.png",
-    "assets/ResNet",
-    "批量归一化.md",
-    "我的日记.md",
-    "assets/批量归一化/file-20260827150950204.png",
-    "assets/批量归一化",
-    "GooleNet.md",
-    "assets/GooleNet/file-20260826090221277.png",
-    "assets/GooleNet/file-20260825154700717.png",
-    "assets/GooleNet",
-    "NIN.md",
-    "过拟合和欠拟合.md",
-    "模型初始化.md",
-    "感知机.md",
-    "反向积累.md",
-    "多输入多输出.md",
-    "多层感知机.md",
-    "丢弃法.md",
-    "池化.md",
-    "VGG.md",
-    "Softmax回归.md",
-    "assets/NIN/file-20260825112557055.png",
-    "assets/NIN/file-20260825112438199.png",
-    "assets/NIN",
-    "assets/VGG/file-20260824172944821.png",
-    "assets/VGG",
-    "AlexNet.md",
-    "assets/AlexNet/file-20260824105923933.png",
-    "assets/AlexNet/file-20260824105721908.png",
-    "assets/AlexNet",
-    "assets/池化",
-    "assets/多输入多输出",
-    "填充.md",
-    "assets/填充",
-    "梯度下降.md",
-    "损失函数.md",
-    "数值稳定性.md",
-    "全连接重新连接.md",
-    "模型选择.md",
-    "欢迎.md"
+    "assets/LSTM/file-20261217171208849.png",
+    "assets/LSTM/file-20261217170913401.png",
+    "assets/LSTM/file-20261217170554001.png",
+    "assets/LSTM/file-20261217170505381.png",
+    "assets/LSTM",
+    "GRU.md",
+    "LSTM.md",
+    "未命名",
+    "assets/GRU/file-20261216170141303.png",
+    "assets/GRU/file-20261216164303111.png",
+    "assets/GRU/file-20261216164037339.png",
+    "assets/GRU",
+    "AI-of-limu/GRU.md",
+    "AI-of-limu/GRU.md",
+    "Pasted image 20261216162814.png",
+    "Pasted image 20261216162753.png",
+    "file-20261216162603327.png",
+    "AI-of-limu/GRU门控.md",
+    "AI-of-limu/RNN.md",
+    "GRU门控.md",
+    "Pasted image 20261216162234.png",
+    "AI-of-limu/pictures",
+    "AI-of-limu/pictures/pictures"
   ]
 }
